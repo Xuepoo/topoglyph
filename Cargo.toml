@@ -96,7 +96,7 @@ vectomancy-svg = "8.1.0"
 # vectomancy-web/wasm-engine.
 vectomancy-video = "8.1.0"
 
-smallvec = "1.11"
+smallvec = "2.0"
 serde = { version = "1.0", features = ["derive"] }
 rayon = "1.8"
 bitflags = "2.4"
